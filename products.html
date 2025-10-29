@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Shop N Go</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><i class="fas fa-store"></i> Shop N Go</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link active">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Everything you need, right here at Shop N Go</p>
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="product-categories">
+        <div class="container">
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="beer-wine">Beer & Wine</button>
+                <button class="filter-btn" data-category="cigarettes">Cigarettes</button>
+                <button class="filter-btn" data-category="candy">Candy & Snacks</button>
+                <button class="filter-btn" data-category="soft-drinks">Soft Drinks</button>
+                <button class="filter-btn" data-category="lottery">Lottery</button>
+            </div>
+
+            <div class="products-container">
+                <!-- Beer & Wine Products -->
+                <div class="product-item" data-category="beer-wine">
+                    <div class="product-image">
+                        <i class="fas fa-beer"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bud Light</h3>
+                        <p>12 Pack Cans</p>
+                        <span class="price">$12.99</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="beer-wine">
+                    <div class="product-image">
+                        <i class="fas fa-wine-bottle"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Corona Extra</h3>
+                        <p>6 Pack Bottles</p>
+                        <span class="price">$8.99</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="beer-wine">
+                    <div class="product-image">
+                        <i class="fas fa-wine-glass"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cabernet Sauvignon</h3>
+                        <p>750ml Bottle</p>
+                        <span class="price">$15.99</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="beer-wine">
+                    <div class="product-image">
+                        <i class="fas fa-beer"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Miller Lite</h3>
+                        <p>12 Pack Cans</p>
+                        <span class="price">$11.99</span>
+                    </div>
+                </div>
+
+                <!-- Cigarette Products -->
+                <div class="product-item" data-category="cigarettes">
+                    <div class="product-image">
+                        <i class="fas fa-smoking"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Marlboro Red</h3>
+                        <p>Pack of 20</p>
+                        <span class="price">$7.99</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="cigarettes">
+                    <div class="product-image">
+                        <i class="fas fa-smoking"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Newport</h3>
+                        <p>Pack of 20</p>
+                        <span class="price">$7.49</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="cigarettes">
+                    <div class="product-image">
+                        <i class="fas fa-smoking"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Camel Blue</h3>
+                        <p>Pack of 20</p>
+                        <span class="price">$7.29</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="cigarettes">
+                    <div class="product-image">
+                        <i class="fas fa-smoking"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>American Spirit</h3>
+                        <p>Pack of 20</p>
+                        <span class="price">$8.99</span>
+                    </div>
+                </div>
+
+                <!-- Candy & Snacks -->
+                <div class="product-item" data-category="candy">
+                    <div class="product-image">
+                        <i class="fas fa-candy-cane"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Snickers</h3>
+                        <p>King Size</p>
+                        <span class="price">$1.99</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="candy">
+                    <div class="product-image">
+                        <i class="fas fa-candy-cane"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>M&M's</h3>
+                        <p>Family Size</p>
+                        <span class="price">$2.49</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="candy">
+                    <div class="product-image">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Oreos</h3>
+                        <p>Family Pack</p>
+                        <span class="price">$3.99</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="candy">
+                    <div class="product-image">
+                        <i class="fas fa-candy-cane"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Skittles</h3>
+                        <p>Sharing Size</p>
+                        <span class="price">$1.79</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="candy">
+                    <div class="product-image">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Doritos</h3>
+                        <p>Nacho Cheese</p>
+                        <span class="price">$2.99</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="candy">
+                    <div class="product-image">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lay's Chips</h3>
+                        <p>Classic</p>
+                        <span class="price">$2.49</span>
+                    </div>
+                </div>
+
+                <!-- Soft Drinks -->
+                <div class="product-item" data-category="soft-drinks">
+                    <div class="product-image">
+                        <i class="fas fa-glass-whiskey"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Coca-Cola</h3>
+                        <p>12 Pack Cans</p>
+                        <span class="price">$5.99</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="soft-drinks">
+                    <div class="product-image">
+                        <i class="fas fa-glass-whiskey"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pepsi</h3>
+                        <p>12 Pack Cans</p>
+                        <span class="price">$5.99</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="soft-drinks">
+                    <div class="product-image">
+                        <i class="fas fa-glass-whiskey"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Red Bull</h3>
+                        <p>4 Pack</p>
+                        <span class="price">$7.99</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="soft-drinks">
+                    <div class="product-image">
+                        <i class="fas fa-glass-whiskey"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Monster Energy</h3>
+                        <p>4 Pack</p>
+                        <span class="price">$6.99</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="soft-drinks">
+                    <div class="product-image">
+                        <i class="fas fa-glass-whiskey"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Gatorade</h3>
+                        <p>6 Pack</p>
+                        <span class="price">$4.99</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="soft-drinks">
+                    <div class="product-image">
+                        <i class="fas fa-glass-whiskey"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Sprite</h3>
+                        <p>12 Pack Cans</p>
+                        <span class="price">$5.99</span>
+                    </div>
+                </div>
+
+                <!-- Lottery -->
+                <div class="product-item" data-category="lottery">
+                    <div class="product-image">
+                        <i class="fas fa-ticket-alt"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Texas Lotto</h3>
+                        <p>Quick Pick</p>
+                        <span class="price">$2.00</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="lottery">
+                    <div class="product-image">
+                        <i class="fas fa-ticket-alt"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Powerball</h3>
+                        <p>Quick Pick</p>
+                        <span class="price">$2.00</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="lottery">
+                    <div class="product-image">
+                        <i class="fas fa-ticket-alt"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Mega Millions</h3>
+                        <p>Quick Pick</p>
+                        <span class="price">$2.00</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="lottery">
+                    <div class="product-image">
+                        <i class="fas fa-ticket-alt"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Scratch-Off</h3>
+                        <p>$1 Game</p>
+                        <span class="price">$1.00</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="lottery">
+                    <div class="product-image">
+                        <i class="fas fa-ticket-alt"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Scratch-Off</h3>
+                        <p>$5 Game</p>
+                        <span class="price">$5.00</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="lottery">
+                    <div class="product-image">
+                        <i class="fas fa-ticket-alt"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Scratch-Off</h3>
+                        <p>$10 Game</p>
+                        <span class="price">$10.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-store"></i> Shop N Go</h3>
+                    <p>Your trusted neighborhood convenience store serving Terrell, TX since day one.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Store Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 807 E Moore Ave, Terrell, TX 75160</p>
+                    <p><i class="fas fa-phone"></i> (972) 524-0426</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shop N Go. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
